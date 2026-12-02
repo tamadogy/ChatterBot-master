@@ -1,6 +1,7 @@
 ![ChatterBot: Machine learning in Python](https://i.imgur.com/b3SCmGT.png)
 
 # ChatterBot
+# Get for badge
 
 ChatterBot is a machine-learning based conversational dialog engine built in
 Python which makes it possible to generate responses based on collections of
